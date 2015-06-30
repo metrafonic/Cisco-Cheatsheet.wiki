@@ -5,3 +5,7 @@ Welcome to the Cisco-Cheatsheet wiki!
 Documents covering the basics can be found in the sidebar to the right. Commands are tested with the CISCO Catalyst 2960.
 
 This wiki is not guaranteed to be correct, use at your own risk.
+
+## Getting Started
+
+View the [Basic Setup](/setup)
