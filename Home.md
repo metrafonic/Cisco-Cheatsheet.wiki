@@ -1,4 +1,4 @@
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Cisco_logo.svg/500px-Cisco_logo.svg.png)
+![](http://photos.webwire.com/prmedia/2/198582/198582-1.png?201562923126)
 
 Welcome to the Cisco-Cheatsheet wiki!
 
