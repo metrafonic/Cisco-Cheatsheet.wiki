@@ -8,4 +8,4 @@ This wiki is not guaranteed to be correct, use at your own risk.
 
 ## Getting Started
 
-View the [Basic Setup](/setup)
+View the [Basic Configuration w Auth](1.-Basic-Configuration-w-Auth)
