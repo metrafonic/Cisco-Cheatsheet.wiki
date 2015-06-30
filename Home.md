@@ -8,4 +8,6 @@ Documents covering the basics can be found in the sidebar to the right. Commands
 
 View the [Basic Configuration w Auth](1.-Basic-Configuration-w-Auth)
 
+### Disclaimer
+
 This wiki is not guaranteed to be correct, use at your own risk.
