@@ -1,5 +1,3 @@
-# Basic Configuration w Auth:
-
 ##  Change Hostname:
 
     > enable

@@ -1,5 +1,3 @@
-# Configuration of EIGRP
-
 ##  On/Off
 
 **Enable EIGRP**

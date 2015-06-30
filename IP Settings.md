@@ -1,5 +1,3 @@
-# IP Settings:
-
 ##  Set IP address & enable interface:
     
     (config)# interface g0/0
